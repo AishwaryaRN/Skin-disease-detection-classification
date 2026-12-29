@@ -48,6 +48,10 @@ Skin-disease-detection-classification/
 ├── requirements.txt
 ├── .gitignore
 ├── README.md
+├── screenshots/
+│   ├── home-page.png
+│   ├── image-upload.png
+│   └── prediction-result.png
 ├── templates/
 │   ├── index.html
 │   └── result.html
