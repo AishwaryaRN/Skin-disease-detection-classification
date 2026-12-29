@@ -108,4 +108,4 @@ This project is developed for academic and educational purposes only. The predic
 ![Image Upload](screenshots/image-upload.png)
 
 ### Prediction Result
-![Prediction Result](screenshots/prediction-result.png)
+![Prediction Result](screenshots/prediction-result.png.png)
