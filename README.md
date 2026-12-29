@@ -98,3 +98,14 @@ http://127.0.0.1:5000
 ## ⚠️ Disclaimer
 
 This project is developed for academic and educational purposes only. The predictions are AI-generated image classifications and should not be considered medical diagnoses or a substitute for professional dermatological advice.
+
+## 📸 Application Screenshots
+
+### Home Page
+![Home Page](screenshots/Homepage.png)
+
+### Image Upload
+![Image Upload](screenshots/image-upload.png)
+
+### Prediction Result
+![Prediction Result](screenshots/prediction-result.png)
